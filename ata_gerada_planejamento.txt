@@ -1,0 +1,64 @@
+TIPO DE REUNIAO: PLANEJAMENTO
+========================================
+
+**Ata de Reunião**
+
+**Dados da Reunião**
+---------------
+
+* Data: [Não especificada]
+* Hora: [Não especificada]
+* Local: [Não especificada]
+* Participantes: Ana, Beatriz, Carlos, Julia, Lucas, Maria, Pedro, Rafael, Scrum Master
+
+**Decisões Tomadas**
+-------------------
+
+1. **Prioridade para o próximo ciclo**: Notificações e modo escuro foram priorizadas para o próximo ciclo.
+2. **Finalização do módulo de autenticação**: Carlos deve finalizar o módulo de autenticação até quarta-feira.
+3. **Ajuste na estratégia de invalidação de cache**: Lucas deve ajustar a estratégia de invalidação de cache no seu PR até amanhã.
+4. **Atualização do PR**: Lucas deve atualizar o PR até amanhã.
+5. **Revisão dos PRs abertos**: A equipe deve revisar os PRs abertos antes do deploy.
+6. **Criação de um template para documentação de decisões**: Ana deve criar um template para documentação de decisões.
+
+**Tarefas e Responsáveis**
+---------------------------
+
+1. **Carlos**:
+ * Finalizar o módulo de autenticação até quarta-feira.
+ * Corrigir o bug de autenticação.
+2. **Lucas**:
+ * Ajustar a estratégia de invalidação de cache no PR até amanhã.
+ * Atualizar o PR até amanhã.
+3. **Beatriz**:
+ * Terminar os protótipos do design do dashboard.
+4. **Rafael**:
+ * Completar os testes do módulo de pagamento.
+5. **Ana**:
+ * Criar um template para documentação de decisões.
+6. **Maria**:
+ * Rever o PR de Lucas com melhorias de performance no carregamento.
+
+**Prazos**
+---------
+
+1. **Quarta-feira**: O módulo de autenticação deve ser finalizado.
+2. **Amanhã**:
+ * Lucas deve atualizar o PR.
+ * Lucas deve ajustar a estratégia de invalidação de cache no PR.
+3. **Próximo ciclo**: Prioridade para notificações e modo escuro.
+
+**Tópicos Discutidos**
+---------------------
+
+1. Planejamento do sprint.
+2. Revisão de PRs abertos antes do deploy.
+3. Brainstorming sobre novas funcionalidades.
+4. Melhorias de design e UX.
+5. Problemas de caching e desatualização de dados.
+6. Estimativa de tarefas e melhorias de documentação.
+7. Retrospectiva da sprint anterior.
+8. Novas funcionalidades: notificações em tempo real, modo escuro, integração com calendário externo, etc.
+9. Comunicação da equipe.
+10. Processo de code review.
+11. Documentação de decisões técnicas.

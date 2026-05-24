@@ -1,0 +1,1500 @@
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Ana: Vamos continuar. Próximo ponto da pauta.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
+Beatriz: Meu impedimento é que preciso de acesso ao servidor de homologação.
+Scrum Master: Vou resolver isso ainda hoje Beatriz.
+Rafael: Ontem fiz a revisão dos PRs. Hoje começo os testes do módulo de pagamento.
+Rafael: Sem impedimentos por aqui.
+Scrum Master: Perfeito. Encerrando a daily.
+Pedro: Certo. Passando para o próximo tópico.
+Julia: Pessoal, hoje vamos fazer um brainstorming sobre novas funcionalidades.
+Ana: Que tal adicionar notificações em tempo real para os usuários?
+Carlos: Boa ideia. Poderíamos usar WebSockets para isso.
+Maria: E que tal um modo escuro? Muitos usuários pedem isso.
+Pedro: Concordo com o modo escuro. É relativamente simples de implementar.
+Julia: Também pensei em integração com calendário externo como Google Calendar.
+Rafael: Isso seria muito útil para os usuários corporativos.
+Beatriz: Do ponto de vista de UX, poderíamos melhorar o onboarding.
+Ana: Boa sugestão. O onboarding atual é um pouco confuso.
+Julia: Vamos priorizar notificações e modo escuro para o próximo ciclo.
+Maria: Antes de continuar, tem mais alguma dúvida?
+Pedro: Vamos revisar os PRs abertos antes do deploy.
+Carlos: Tenho um PR com a correção do bug de autenticação.
+Ana: Já revisei o PR do Carlos. Está bom para merge.
+Lucas: Eu tenho um PR com melhorias de performance no carregamento.
+Maria: Vi o PR do Lucas. Tem um ponto que precisamos discutir.
+Lucas: Qual ponto Maria?
+Maria: A forma como você está fazendo o caching pode causar problemas com dados desatualizados.
+Lucas: Entendi. Vou ajustar a estratégia de invalidação de cache.
+Pedro: Certo. Lucas, atualiza o PR até amanhã?
+Lucas: Sim, faço isso hoje à tarde.
+Carlos: Podemos seguir em frente.
+Ana: Vamos começar a retrospectiva. O que foi bem nessa sprint?
+Carlos: A comunicação da equipe melhorou bastante.
+Maria: Concordo. As dailies estão mais objetivas.
+Pedro: O processo de code review também ficou mais ágil.
+Julia: O que podemos melhorar?
+Beatriz: Acho que precisamos melhorar a estimativa das tarefas.
+Rafael: Verdade, algumas tarefas levaram muito mais tempo do que o previsto.
+Lucas: Também acho que podemos documentar melhor as decisões técnicas.
+Ana: Ótimos pontos. Vou criar um template para documentação de decisões.
+Carlos: Boa ideia Ana. Isso vai ajudar muito os novos membros.
+Julia: Ótimo. Avançando na pauta.
+Ana: Bom dia pessoal, vamos começar a reunião de planejamento do sprint.
+Carlos: Oi Ana, tudo bem. Tenho algumas tarefas para propor hoje.
+Maria: Eu também. Preparei uma lista com as pendências do sprint anterior.
+Pedro: Antes de começar, precisamos revisar o que ficou em aberto na última sprint.
+Ana: Concordo Pedro. Quais itens ficaram pendentes?
+Maria: O módulo de autenticação ainda não foi finalizado.
+Carlos: Verdade, eu estava trabalhando nisso. Tive um problema com a integração do JWT.
+Pedro: Entendido. Carlos, você consegue finalizar até quarta-feira?
+Carlos: Sim, consigo. Preciso de mais dois dias no máximo.
+Ana: Ótimo. Vamos marcar isso como prioridade então.
+Scrum Master: Bom dia time, vamos fazer a daily.
+Lucas: Ontem finalizei a tela de login. Hoje vou trabalhar na tela de cadastro.
+Scrum Master: Algum impedimento Lucas?
+Lucas: Não, está tudo certo.
+Beatriz: Ontem trabalhei no design do dashboard. Hoje termino os protótipos.
